@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281138550598",
+    "project_id": "jobthreexm",
+    "storage_bucket": "jobthreexm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281138550598:android:777c1a407d4a29f3a3b747",
+        "android_client_info": {
+          "package_name": "com.example.jobthreexm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC72u2WS8exZ5N0tjuS8fQ5bzpJiG_ATng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
